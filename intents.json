@@ -1,0 +1,54 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "is anyone there", "hey there", "howdy"],
+      "responses": ["Hello! Welcome to our support center. How can I help you today?", "Hi there! What can I do for you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "talk to you later", "I'm leaving", "that's all for now"],
+      "responses": ["Goodbye! Have a great day.", "Thanks for chatting with us. Take care!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "that's helpful", "thanks a lot", "appreciate it", "thank you so much"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["where is my order", "track my order", "order status", "has my order shipped", "when will my order arrive", "I want to check my order", "my order hasn't arrived"],
+      "responses": ["You can track your order in the 'My Orders' section. Could you share your order ID so I can look into it for you?"]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["what is your return policy", "can I return this item", "how do returns work", "return policy", "how many days to return", "I want to send this back"],
+      "responses": ["You can return most items within 30 days of delivery for a full refund, as long as they're unused and in original packaging."]
+    },
+    {
+      "tag": "refund_request",
+      "patterns": ["I want a refund", "refund my order", "how do I get my money back", "request a refund", "refund status", "please refund me"],
+      "responses": ["I'm sorry for the trouble. I can start a refund request for you - could you share your order ID and the reason for the refund?"]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": ["how long does shipping take", "shipping cost", "do you ship internationally", "delivery time", "shipping options", "how much is delivery"],
+      "responses": ["Standard shipping usually takes 3-5 business days. Express shipping is available at checkout for faster delivery."]
+    },
+    {
+      "tag": "payment_issue",
+      "patterns": ["my payment failed", "I was charged twice", "payment not going through", "billing issue", "card declined", "double charge on my card"],
+      "responses": ["I'm sorry about the payment trouble. Could you tell me what error message you saw, and whether the amount was deducted from your account?"]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["I received a damaged item", "my order is wrong", "I'm not happy with this product", "this is a bad experience", "I want to complain", "the product I got is broken"],
+      "responses": ["I'm really sorry to hear that. Let's get this sorted out - could you share your order ID and a brief description of the issue?"]
+    },
+    {
+      "tag": "talk_to_human",
+      "patterns": ["talk to a human", "I want a real person", "connect me to an agent", "speak to customer service", "human support", "can I speak with someone real"],
+      "responses": ["Sure, I'll connect you to one of our support agents. Please hold on for a moment."]
+    }
+  ]
+}
